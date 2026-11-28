@@ -1,6 +1,7 @@
 # AI Image Marker
 
 A free desktop utility for adding an AI-generation declaration to JPEG, PNG, TIFF and WebP images. Drop a batch into the queue, choose a declaration, then select **Label images**. By default the app saves a labelled copy beside each original. Select an image to see its saved AI marking under the preview filename. Images with an existing AI disclosure show a shield and **Already labelled** in either queue view. A supported AI source type in a C2PA creation action shows **Declared in Content Credentials** beneath the badge. These files are skipped during import. The shield identifies a recorded disclosure; signature validation is separate. After saving a labelled copy, the badge reads that copy. Choose **View metadata** to see the value actually stored in the file.
+<img width="1275" height="815" alt="AI image marker" src="https://github.com/user-attachments/assets/7bc1bd90-a1a0-4ec1-9696-5af76391273f" />
 
 The Windows, macOS and Linux apps share the same interface, queue, settings, reports and metadata engine. Wails displays the HTML interface using the platform web view. Processing runs locally in Go and ExifTool. The app requires no account.
 
