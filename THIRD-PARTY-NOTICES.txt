@@ -1,0 +1,16 @@
+AI Image Marker third-party software
+
+ExifTool 13.63 by Phil Harvey, https://exiftool.org/
+Distributed under the same terms as Perl (Artistic License or GPL).
+Exact upstream source is included at third_party/ExifTool-13.63-source.tar.gz
+in the source distribution. Windows includes the ExifTool launcher by Oliver
+Betz (CC0), Strawberry Perl and its supporting libraries. See third_party/
+for the upstream terms and readme_windows.txt. The original Windows archive
+was exiftool-13.63_64.zip, SHA256
+7a4bff4b1d6ee15adef882837847f76c0ed23228d294feed285939b6c9b293bd.
+
+Wails v2, https://github.com/wailsapp/wails, is MIT licensed.
+The desktop app uses the operating system's web view. Individual Go modules
+and their versions appear in go.mod and go.sum. Their licensing files are
+included under third_party/go-modules. The Go standard library and WebView2
+loader notices are also included under third_party.
