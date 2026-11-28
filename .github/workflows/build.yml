@@ -15,12 +15,12 @@ jobs:
         runner: [windows-2022, macos-15, macos-15-intel, ubuntu-24.04]
     runs-on: ${{ matrix.runner }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-go@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-go@v6
         with:
           go-version-file: go.mod
           cache: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - if: runner.os == 'Linux'
@@ -32,7 +32,7 @@ jobs:
           tar -xzf third_party/ExifTool-13.63-source.tar.gz -C "$RUNNER_TEMP"
           AI_MARKER_TEST_EXIFTOOL="$RUNNER_TEMP/exiftool-13.63/exiftool" AI_MARKER_TEST_REFERENCE="$RUNNER_TEMP/exiftool-13.63/t/images" go test -race ./internal/...
       - run: python scripts/build.py
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: desktop-${{ matrix.runner }}
           path: dist/*
@@ -45,7 +45,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v7
         with:
           pattern: desktop-*
           path: downloads
